@@ -66,6 +66,7 @@
 ---
 
 ## 🎬 2. Demo
+> 아래 이미지 클릭 시, YouTube 시연 영상으로 이동
 
 <div align="center">
 
